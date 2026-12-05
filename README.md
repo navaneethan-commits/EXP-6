@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Navaneethan S | **Reg. No.:** | 26007760 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 05/12/2026 | **Batch / Section:** | 260DJ84 |
 
 ---
 
@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="612" height="418" alt="image" src="https://github.com/user-attachments/assets/816e8752-3a72-4d41-9ac4-65d370cf55ab" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,49 +58,51 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="1237" height="741" alt="WhatsApp Image 2026-12-05 at 9 10 57 PM" src="https://github.com/user-attachments/assets/489f1010-1c38-43fe-bb93-f462890a8eea" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="1252" height="727" alt="WhatsApp Image 2026-12-05 at 9 10 57 PM (1)" src="https://github.com/user-attachments/assets/6317d73f-fe46-430d-87d1-788123f54490" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = 7 Vrms frequency      Frequency f = 1000 Hz      Null voltage = 0.00 V**
 
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |0 | 0|
+| 2 | 1| 11|
+| 3 | 2| 22|
+| 4 | 3| 33|
+| 5 | 4| 44|
+| 6 | 5| 55|
+| 7 | 6| 66|
+| 8 | 7| 77|
+| 9 | 8| 88|
+| 10| 9| 99|
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |0 | 0|
+| 2 | 1| -11|
+| 3 | 2| -22|
+| 4 | 3| -33|
+| 5 | 4| -44|
+| 6 | 5| -55|
+| 7 | 6| -66|
+| 8 | 7| -77|
+| 9 | 8| -88|
+| 10| 9| -99|
 
 ## FORMULA
 
@@ -110,8 +113,9 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
+<img width="338" height="251" alt="image" src="https://github.com/user-attachments/assets/6809f957-5d12-4817-b66d-40fbaff4a403" />
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="417" height="288" alt="image" src="https://github.com/user-attachments/assets/214ab1fd-a139-475d-97f0-c3f865049005" />
 
 **Figure 4:** LVDT characteristics
 
